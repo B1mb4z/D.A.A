@@ -1,1 +1,16 @@
-{ "expo": { "name": "Loja Expo", "slug": "loja-expo", "version": "1.0.0", "userInterfaceStyle": "automatic" } }
+{
+  "expo": {
+    "name": "Loja Expo",
+    "slug": "loja-expo",
+    "version": "1.0.0",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O app usa a câmera para você tirar fotos."
+        }
+      ]
+    ]
+  }
+}

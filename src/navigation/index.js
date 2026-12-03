@@ -11,9 +11,10 @@ import LoginScreen from '../screens/LoginScreen';
 import ProductsScreen from '../screens/ProductsScreen';
 import CartScreen from '../screens/CartScreen';
 import ProfileScreen from '../screens/ProfileScreen';
+import CameraScreen from '../screens/CameraScreen';
 
 const Tab = createBottomTabNavigator();
-const icons = { Produtos: 'storefront', Carrinho: 'cart', Perfil: 'person' };
+const icons = { Produtos: 'storefront', Carrinho: 'cart', Câmera: 'camera', Perfil: 'person' };
 
 function Tabs() {
   const { theme } = useTheme();
@@ -32,6 +33,7 @@ function Tabs() {
     >
       <Tab.Screen name="Produtos" component={ProductsScreen} />
       <Tab.Screen name="Carrinho" component={CartScreen} options={{ tabBarBadge: count || undefined }} />
+      <Tab.Screen name="Câmera" component={CameraScreen} />
       <Tab.Screen name="Perfil" component={ProfileScreen} />
     </Tab.Navigator>
   );
